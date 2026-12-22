@@ -1,144 +1,87 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en" data-lang="en">
-	<head>
-		<title>Aleksei Trofimov - Solutions Architect, Team Lead, Go Engineer</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="keywords" content="solutions architect, team lead, go, golang, architecture, platform engineering, microservices, kafka, kubernetes, архитектор" />
-		<meta name="description" content="Solutions Architect, Team Lead and Go Engineer with 13 years in IT. Architecture governance, internal engineering platform, monolith decomposition, M&amp;A integration." />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<!--[if lte IE 9]><link rel="stylesheet" href="assets/css/ie9.css" /><![endif]-->
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-		<style type="text/css">
-			/* language switch */
-			html[data-lang="en"] .ru,
-			html[data-lang="ru"] .en { display: none !important; }
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Aleksei Trofimov - Solutions Architect, Team Lead, Go Engineer</title>
+<meta name="keywords" content="solutions architect, team lead, go, golang, architecture, platform engineering, microservices, kafka, kubernetes, архитектор" />
+<meta name="description" content="Solutions Architect, Team Lead and Go Engineer with 13 years in IT. Architecture governance, internal engineering platform, monolith decomposition, M&amp;A integration." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://4yvi.ru/" />
+<meta property="og:title" content="Aleksei Trofimov - Solutions Architect, Team Lead, Go Engineer" />
+<meta property="og:image" content="https://4yvi.ru/images/og.jpg" />
+<meta name="theme-color" content="#eeede9" />
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
 
-			.lang-switch {
-				position: fixed;
-				top: 1rem;
-				right: 1rem;
-				z-index: 10001;
-				font-size: 0.75rem;
-				letter-spacing: 0.1rem;
-				text-transform: uppercase;
-			}
+<div class="hero">
+<aside class="rail" aria-hidden="true">
+<span class="rail-year">© <span class="year">2026</span></span>
+<span class="rail-line"></span>
+<span class="rail-slogan"><span class="en">Architecture that ships</span><span class="ru">Архитектура, которая работает</span></span>
+</aside>
 
-			.lang-switch a {
-				color: rgba(255, 255, 255, 0.5);
-				border-bottom: none;
-				cursor: pointer;
-				padding: 0.25rem 0.4rem;
-			}
+<header class="topbar">
+<nav>
+<a href="#about"><span class="en">About</span><span class="ru">О себе</span></a>
+<a href="#experience"><span class="en">Experience</span><span class="ru">Опыт</span></a>
+<a href="#skills"><span class="en">Skills</span><span class="ru">Навыки</span></a>
+<a href="#contact"><span class="en">Contact</span><span class="ru">Контакты</span></a>
+</nav>
+<div class="actions">
+<div class="lang-switch"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="ru">RU</button></div>
+<a class="btn" href="https://t.me/oi4yvi" target="_blank" rel="noopener"><span class="en">Let’s talk</span><span class="ru">Написать</span> ↗</a>
+</div>
+</header>
 
-			html[data-lang="en"] .lang-switch a[data-set-lang="en"],
-			html[data-lang="ru"] .lang-switch a[data-set-lang="ru"] {
-				color: #ffffff;
-				border-bottom: solid 1px #ffffff;
-			}
+<svg class="wires" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 290H90V430H0" />
+<path d="M0 430L90 350" />
+<path d="M330 660H520L600 580H760V300H880" />
+<path d="M600 580V720H800" />
+<path d="M880 220H1120V480" />
+</svg>
+<div class="glow" aria-hidden="true"></div>
 
-			/* experience */
-			.job { margin-bottom: 2.5rem; }
-			.job h3 { margin-bottom: 0.25rem; }
-			.job .meta { font-size: 0.85rem; opacity: 0.7; margin-bottom: 1rem; }
-			.job h4 { margin: 1.25rem 0 0.5rem 0; font-size: 0.8rem; letter-spacing: 0.1rem; text-transform: uppercase; }
-			.job ul { margin-bottom: 0.5rem; }
+<div class="hero-text">
+<h1>
+<span class="hello"><span class="en">Hello,</span><span class="ru">Привет,</span></span>
+<span class="name"><span class="en">I’m Aleksei Trofimov</span><span class="ru">я Алексей Трофимов</span></span>
+</h1>
+<p class="role">Solutions Architect, Team Lead, <span class="en">Go Engineer</span><span class="ru">Go-разработчик</span>.</p>
+<p class="tagline"><span class="en">Architecture, platform engineering and hands-on Go development for high-load systems</span><span class="ru">Архитектура, платформенная инженерия и разработка на Go для высоконагруженных систем</span></p>
+<ul class="stats">
+<li><strong>13</strong><span><span class="en">years<br />in IT</span><span class="ru">лет<br />в IT</span></span></li>
+<li><strong>20+</strong><span><span class="en">Go microservices<br />built</span><span class="ru">микросервисов<br />на Go</span></span></li>
+<li><strong>10+</strong><span><span class="en">cross-functional<br />teams launched</span><span class="ru">кросс-функциональных<br />команд запущено</span></span></li>
+</ul>
+</div>
 
-			/* preloader */
-			#preloader{
-				position: fixed;
-				top: 0;
-				left: 0;
-				width: 100%;
-				height: 100%;
-				background: #000;
-				z-index: 9999;
-				text-align: center;
-			}
+<img class="portrait" src="images/portrait.webp" width="1200" height="1600" alt="Aleksei Trofimov" fetchpriority="high" />
 
-			#preloader span{
-				margin-top: 25%;
-			}
+<div class="hero-foot">
+<span><span class="en">Scroll down</span><span class="ru">Листайте вниз</span></span>
+<a href="#about"><span class="en">Discover more</span><span class="ru">Подробнее</span> ↓</a>
+</div>
+</div>
 
-			.loader{
-				-webkit-animation: preloader 1.5s infinite linear;
-				-moz-animation: preloader 1.5s infinite linear;
-				-ms-animation: preloader 1.5s infinite linear;
-				-o-animation: preloader 1.5s infinite linear;
-				animation: preloader 1.5s infinite linear;
-			}
-
-			@-webkit-keyframes preloader {
-				to { -webkit-transform: rotate(360deg); }
-			}
-
-			@-moz-keyframes preloader {
-				to { -moz-transform: rotate(360deg); }
-			}
-
-			@-ms-keyframes preloader {
-				to { -ms-transform: rotate(360deg); }
-			}
-
-			@-o-keyframes preloader {
-				to { -o-transform: rotate(360deg); }
-			}
-
-			@keyframes preloader {
-				to { transform: rotate(360deg); }
-			}
-		</style>
-	</head>
-	<body>
-		<div id="preloader">
-			<span class="fa fa-cog fa-4x fa-fw loader"></span>
-		</div>
-
-		<div class="lang-switch">
-			<a data-set-lang="en">EN</a> / <a data-set-lang="ru">RU</a>
-		</div>
-
-		<!-- Wrapper -->
-			<div id="wrapper">
-
-				<!-- Header -->
-					<header id="header">
-						<div class="logo">
-							<span class="icon fa-code"></span>
-						</div>
-						<div class="content">
-							<div class="inner">
-								<h1><span class="en">Aleksei Trofimov</span><span class="ru">Алексей Трофимов</span></h1>
-								<p>Solutions Architect, Team Lead, <span class="en">Go Engineer</span><span class="ru">Go-разработчик</span></p>
-								<p><span class="en">Architecture, platform engineering and hands-on Go development for high-load systems</span><span class="ru">Архитектура, платформенная инженерия и разработка на Go для высоконагруженных систем</span></p>
-							</div>
-						</div>
-						<nav>
-							<ul>
-								<li><a href="#about"><span class="en">About</span><span class="ru">О себе</span></a></li>
-								<li><a href="#experience"><span class="en">Experience</span><span class="ru">Опыт</span></a></li>
-								<li><a href="#skills"><span class="en">Skills</span><span class="ru">Навыки</span></a></li>
-								<li><a href="#contact"><span class="en">Contact</span><span class="ru">Контакты</span></a></li>
-							</ul>
-						</nav>
-					</header>
-
-				<!-- Main -->
-					<div id="main">
-
-						<!-- About -->
-							<article id="about">
-								<h2 class="major"><span class="en">About me</span><span class="ru">О себе</span></h2>
+<main>
+<section id="about" class="block">
+<h2 class="section-title"><span class="num">01</span><span class="en">About me</span><span class="ru">О себе</span></h2>
+<div class="body lead">
 								<section>
 									<p class="en">Architect with 13 years in IT, including more than 6 years at Lenta Online. Built architecture governance, an internal engineering platform and reliability processes across the company, and led IT integration during a merger of large retail chains and the migration of the entire IT landscape. Built cross-functional teams from scratch with up to 20 direct reports, and served as interim CTO.</p>
 									<p class="ru">Архитектор с 13 годами в IT, из них более 6 лет в Ленте Онлайн. Выстраивал архитектурное управление, инженерную платформу и процессы надежности на уровне компании, руководил интеграцией IT при слиянии крупных розничных сетей и миграцией всего IT-ландшафта. Собирал кросс-функциональные команды с нуля, до 20 прямых подчиненных, временно исполнял обязанности CTO.</p>
 								</section>
-							</article>
+							
+</div>
+</section>
 
-						<!-- Experience -->
-							<article id="experience">
-								<h2 class="major"><span class="en">Experience</span><span class="ru">Опыт работы</span></h2>
-
+<section id="experience" class="block">
+<h2 class="section-title"><span class="num">02</span><span class="en">Experience</span><span class="ru">Опыт работы</span></h2>
+<div class="body">
 								<section class="job">
 									<h3>Highlights</h3>
 									<ul class="en">
@@ -160,8 +103,9 @@
 									<p class="meta en">Remote · May 2020 to present<br />Solutions Architect since January 2023, Team Lead since January 2021, Senior Software Engineer since May 2020. Lenta Online is the app and website for grocery delivery from Lenta stores.</p>
 									<p class="meta ru">Удалённо · май 2020 по настоящее время<br />Solutions Architect с января 2023, Team Lead с января 2021, Senior Software Engineer с мая 2020. Лента Онлайн это приложение и сайт доставки товаров из магазинов Ленты.</p>
 
-									<h4><span class="en">Architecture governance</span><span class="ru">Архитектурное управление</span></h4>
-									<ul class="en">
+									<details>
+<summary><span class="en">Architecture governance</span><span class="ru">Архитектурное управление</span></summary>
+<ul class="en">
 										<li>Set up the architecture committee process and architecture principles, introduced ADRs.</li>
 										<li>Ran architecture reviews and audits of projects for scalability and performance.</li>
 										<li>Created the company technology radar.</li>
@@ -177,9 +121,11 @@
 										<li>Выстроил процесс ведения технического долга.</li>
 										<li>Создал карту сервисов с зонами ответственности, любая команда быстро находит владельца системы.</li>
 									</ul>
+</details>
 
-									<h4><span class="en">M&amp;A integration</span><span class="ru">Интеграция при слиянии компаний</span></h4>
-									<ul class="en">
+									<details>
+<summary><span class="en">M&amp;A integration</span><span class="ru">Интеграция при слиянии компаний</span></summary>
+<ul class="en">
 										<li>Took part in IT integration during the merger of several large retail chains and prepared the IT landscape for expanded operations.</li>
 										<li>Took part in merging the storefronts of the group's brands.</li>
 									</ul>
@@ -187,9 +133,11 @@
 										<li>Участвовал в IT-интеграции при объединении нескольких крупных розничных сетей, подготовил IT-ландшафт к росту операций.</li>
 										<li>Участвовал в объединении витрин брендов группы.</li>
 									</ul>
+</details>
 
-									<h4><span class="en">Internal engineering platform (PaaS)</span><span class="ru">Инженерная платформа (PaaS)</span></h4>
-									<ul class="en">
+									<details>
+<summary><span class="en">Internal engineering platform (PaaS)</span><span class="ru">Инженерная платформа (PaaS)</span></summary>
+<ul class="en">
 										<li>Designed and launched an internal platform bridging development and DevOps. Creating a new service went from weeks or months to a few minutes.</li>
 										<li>Every new service gets monitoring, alerts, dashboards, secrets and base databases out of the box.</li>
 										<li>Built a decentralized system for sharing gRPC, OpenAPI and Kafka contracts. It shortened contract alignment and removed nearly all backward compatibility incidents.</li>
@@ -203,9 +151,11 @@
 										<li>Внедрил отдельные контракты для аналитики, что исключило поломки их интеграций.</li>
 										<li>Внедрил распределенную трассировку и стандартизированное логирование.</li>
 									</ul>
+</details>
 
-									<h4><span class="en">System architecture</span><span class="ru">Архитектура систем</span></h4>
-									<ul class="en">
+									<details>
+<summary><span class="en">System architecture</span><span class="ru">Архитектура систем</span></summary>
+<ul class="en">
 										<li>Designed and run a phased monolith decomposition strategy. All critical functionality has been moved out, which increased overall system stability several times over.</li>
 										<li>Introduced Go and Kafka for asynchronous service communication, and moved service-to-service communication to gRPC.</li>
 										<li>Designed and built more than 20 microservices, including pricing, inventory management and product information.</li>
@@ -223,9 +173,11 @@
 										<li>Разработал интеграции с SAP (товары, остатки, цены) и маркетплейсами, включая AliExpress.</li>
 										<li>Участвовал в проектировании и разработке бэкенда веб-версии Ленты Онлайн.</li>
 									</ul>
+</details>
 
-									<h4><span class="en">Reliability and operations</span><span class="ru">Надежность и эксплуатация</span></h4>
-									<ul class="en">
+									<details>
+<summary><span class="en">Reliability and operations</span><span class="ru">Надежность и эксплуатация</span></summary>
+<ul class="en">
 										<li>Set up the incident management process, including L2 support and on-call rotations for DevOps engineers and developers.</li>
 										<li>Designed a monitoring system for L2 that made incident response 4 times faster.</li>
 										<li>Introduced weekly incident reviews with tracking of follow-up fixes.</li>
@@ -241,9 +193,11 @@
 										<li>Руководил миграцией всего IT-ландшафта между провайдерами, в собственные ЦОД и в Yandex Cloud.</li>
 										<li>Организовывал подготовку и прохождение аудитов.</li>
 									</ul>
+</details>
 
-									<h4><span class="en">Leadership and processes</span><span class="ru">Руководство и процессы</span></h4>
-									<ul class="en">
+									<details>
+<summary><span class="en">Leadership and processes</span><span class="ru">Руководство и процессы</span></summary>
+<ul class="en">
 										<li>Hired and launched more than 10 cross-functional teams, with up to 20 direct reports.</li>
 										<li>Served as interim CTO during a transition period.</li>
 										<li>Introduced AI tools for DevOps, support and development, and built a shared set of AI skills for developers.</li>
@@ -255,6 +209,7 @@
 										<li>Внедрил AI-инструменты в работу DevOps, поддержки и разработки, сформировал общий набор AI-скиллов для разработчиков.</li>
 										<li>Руководил внедрением корпоративного мессенджера Сова и последующим переходом на Mattermost.</li>
 									</ul>
+</details>
 								</section>
 
 								<section class="job">
@@ -263,7 +218,9 @@
 									<p class="meta ru">Москва · Team Lead · июнь 2017 по май 2020</p>
 									<p class="en">Led a development team, designed system architecture, administered servers and implemented cloud solutions, set up CI/CD and hired developers. Projects:</p>
 									<p class="ru">Руководил командой разработки, проектировал архитектуру, администрировал серверы и внедрял облачные решения, настраивал CI/CD, нанимал разработчиков. Проекты:</p>
-									<ul class="en">
+<details>
+<summary><span class="en">Projects</span><span class="ru">Проекты</span></summary>
+<ul class="en">
 										<li>LMS for Russia's largest oil producer</li>
 										<li>loyalty and promotion systems for two of the largest Russian banks</li>
 										<li>internal portal for an Austrian banking and insurance group</li>
@@ -285,6 +242,7 @@
 										<li>сервис онлайн-покупки квартир для девелопера премиум-сегмента</li>
 										<li>сервис подписок для издательского дома</li>
 									</ul>
+</details>
 								</section>
 
 								<section class="job">
@@ -310,11 +268,13 @@
 									<p class="en">Developed the website and accounting systems (PHP, JS, MySQL, 1C), supported servers and networks.</p>
 									<p class="ru">Разработка сайта и учетных систем (PHP, JS, MySQL, 1С), поддержка серверов и сетей.</p>
 								</section>
-							</article>
+							
+</div>
+</section>
 
-						<!-- Skills -->
-							<article id="skills">
-								<h2 class="major"><span class="en">Skills</span><span class="ru">Ключевые навыки</span></h2>
+<section id="skills" class="block">
+<h2 class="section-title"><span class="num">03</span><span class="en">Skills</span><span class="ru">Ключевые навыки</span></h2>
+<div class="body">
 								<section>
 									<h4><span class="en">Architecture</span><span class="ru">Архитектура</span></h4>
 									<p class="en">Enterprise and solution architecture, ADR, NFR, microservices, monolith decomposition, contract-first integration, platform engineering, M&amp;A integration</p>
@@ -345,11 +305,13 @@
 									<p class="en">Russian (native), English</p>
 									<p class="ru">Русский (родной), английский</p>
 								</section>
-							</article>
+							
+</div>
+</section>
 
-						<!-- Contact -->
-							<article id="contact">
-								<h2 class="major"><span class="en">Contact</span><span class="ru">Контакты</span></h2>
+<section id="contact" class="block">
+<h2 class="section-title"><span class="num">04</span><span class="en">Contact</span><span class="ru">Контакты</span></h2>
+<div class="body contact">
 								<div>
 									<span class="en">Based in Los Angeles, USA</span><span class="ru">Живу в Лос-Анджелесе, США</span>
 								</div>
@@ -362,38 +324,24 @@
 								<div>
 									Email - <a href="mailto:gadruit@gmail.com">gadruit@gmail.com</a>
 								</div>
-								<ul class="icons">
-									<li><a href="https://www.instagram.com/io4yvi/" target="_blank" class="icon fa-instagram"><span class="label">Instagram</span></a></li>
-									<li><a href="https://github.com/4yvi" target="_blank" class="icon fa-github"><span class="label">GitHub</span></a></li>
-									<li><a href="https://www.linkedin.com/in/4yvi" target="_blank" class="icon fa-linkedin"><span class="label">Linkedin</span></a></li>
-								</ul>
-							</article>
+								<ul class="socials">
+<li><a href="https://github.com/4yvi" target="_blank" rel="noopener">GitHub ↗</a></li>
+<li><a href="https://www.linkedin.com/in/4yvi" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+<li><a href="https://www.instagram.com/io4yvi/" target="_blank" rel="noopener">Instagram ↗</a></li>
+</ul>
+							
+</div>
+</section>
+</main>
 
-					</div>
+<footer>
+<span>© <span class="year">2026</span> Aleksei Trofimov</span>
+<a href="#"><span class="en">Back to top</span><span class="ru">Наверх</span> ↑</a>
+</footer>
 
-
-				<!-- Footer -->
-					<footer id="footer">
-						<p class="copyright">&copy; <span id="year">2026</span> Aleksei Trofimov</p>
-						<p class="reload-picture"><i class="fa fa-refresh fa-spin fa-fw" aria-hidden="true"></i> <span class="en">Reload this page</span><span class="ru">Обновить страницу</span> <i class="fa fa-github-alt" aria-hidden="true"></i></p>
-					</footer>
-
-			</div>
-
-		<!-- BG -->
-			<div id="bg">
-				<span></span>
-			</div>
-
-		<!-- Scripts -->
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/skel.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
-		<script src="assets/js/lang.js"></script>
-		<!-- Yandex.Metrika counter -->
+<script src="assets/js/lang.js"></script>
+<!-- Yandex.Metrika counter -->
 		<script type="text/javascript"> (function (d, w, c) { (w[c] = w[c] || []).push(function() { try { w.yaCounter41817509 = new Ya.Metrika({ id:41817509, clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true, trackHash:true }); } catch(e) { } }); var n = d.getElementsByTagName("script")[0], s = d.createElement("script"), f = function () { n.parentNode.insertBefore(s, n); }; s.type = "text/javascript"; s.async = true; s.src = "https://mc.yandex.ru/metrika/watch.js"; if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); } })(document, window, "yandex_metrika_callbacks"); </script> <noscript><div><img src="https://mc.yandex.ru/watch/41817509" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 		<!-- /Yandex.Metrika counter -->
-
-	</body>
+</body>
 </html>

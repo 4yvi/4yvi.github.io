@@ -23,17 +23,15 @@
 	try { saved = localStorage.getItem('lang'); } catch (e) {}
 	if (saved === 'ru') setLang('ru');
 
-	var links = document.querySelectorAll('.lang-switch a');
+	var links = document.querySelectorAll('.lang-switch button');
 	for (var i = 0; i < links.length; i++) {
-		links[i].addEventListener('click', function (e) {
-			// keep an open article open: the template closes it on outside clicks
-			e.stopPropagation();
+		links[i].addEventListener('click', function () {
 			var lang = this.getAttribute('data-set-lang');
 			setLang(lang);
 			try { localStorage.setItem('lang', lang); } catch (e) {}
 		});
 	}
 
-	var year = document.getElementById('year');
-	if (year) year.textContent = new Date().getFullYear();
+	var years = document.querySelectorAll('.year');
+	for (var j = 0; j < years.length; j++) years[j].textContent = new Date().getFullYear();
 })();
