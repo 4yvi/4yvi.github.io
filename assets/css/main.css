@@ -260,6 +260,15 @@ details > ul { padding-bottom: 1rem; }
 .socials a { display: block; text-decoration: none; padding: 0.6rem 1rem; border: 1px solid var(--mint); }
 .socials a:hover { background: var(--mint); }
 
+.apps { display: grid; gap: 3.5rem; }
+.apps .shot { display: block; text-decoration: none; margin-bottom: 1.25rem; border: 1px solid var(--line); }
+.apps .shot img { display: block; width: 100%; height: auto; }
+.apps .soon { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; aspect-ratio: 16 / 9; color: var(--muted); font-size: 0.8rem; background: linear-gradient(150deg, rgba(185, 230, 214, 0.35), rgba(220, 210, 243, 0.35)); }
+.apps .soon .icon { width: 6rem; }
+.apps h3 { margin-bottom: 0.25rem; }
+.apps .meta { margin-bottom: 0.6rem; }
+.apps .more { display: inline-block; margin-top: 0.75rem; font-size: 0.85rem; font-weight: 500; }
+
 footer {
 	display: flex;
 	justify-content: space-between;
@@ -275,7 +284,8 @@ footer a { text-decoration: none; }
 	.rail, .wires { display: none; }
 	.hero { height: auto; max-height: none; min-height: 0; }
 	.topbar { flex-direction: column-reverse; align-items: stretch; justify-content: center; gap: 0.6rem; }
-	.topbar nav { justify-content: space-between; gap: 0.5rem; }
+	.topbar nav { justify-content: space-between; gap: 0.5rem; white-space: nowrap; }
+	.topbar nav a { font-size: 0.72rem; }
 	.actions { justify-content: space-between; }
 	.hero-text { margin: 1.5rem 0 0; }
 	.hello { font-size: clamp(4rem, 22vw, 9rem); }
