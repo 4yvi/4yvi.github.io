@@ -22,6 +22,7 @@
 	--lilac: #dcd2f3;
 	--rail: clamp(3rem, 6vw, 5.5rem);
 	--pad: clamp(1.25rem, 3vw, 3rem);
+	--header: 5rem;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -45,7 +46,7 @@ html[data-lang="ru"] .en { display: none !important; }
 	max-height: 62rem;
 	display: flex;
 	flex-direction: column;
-	padding: 0 var(--pad) 0 calc(var(--rail) + var(--pad));
+	padding: var(--header) var(--pad) 0 calc(var(--rail) + var(--pad));
 	overflow: hidden;
 	border-bottom: 1px solid var(--line);
 }
@@ -68,13 +69,21 @@ html[data-lang="ru"] .en { display: none !important; }
 .rail-line { width: 1px; height: 3rem; background: var(--line); }
 
 .topbar {
-	position: relative;
-	z-index: 3;
+	position: fixed;
+	top: 0;
+	right: 0;
+	left: 0;
+	z-index: 10;
+	height: var(--header);
+	background: rgba(238, 237, 233, 0.88);
+	-webkit-backdrop-filter: blur(12px);
+	backdrop-filter: blur(12px);
+	border-bottom: 1px solid var(--line);
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
 	gap: 1rem;
-	padding: 1.5rem 0;
+	padding: 0 var(--pad) 0 calc(var(--rail) + var(--pad));
 }
 .topbar nav { display: flex; gap: clamp(1rem, 3vw, 3rem); }
 .topbar nav a {
@@ -85,7 +94,8 @@ html[data-lang="ru"] .en { display: none !important; }
 	padding-bottom: 0.2rem;
 	border-bottom: 2px solid transparent;
 }
-.topbar nav a:hover { border-color: var(--mint); }
+.topbar nav a:hover,
+.topbar nav a.active { border-color: var(--mint); }
 .actions { display: flex; align-items: center; gap: 1rem; }
 .lang-switch button {
 	background: none;
@@ -199,6 +209,7 @@ h1 { font-weight: 500; line-height: 1; }
 
 /* content */
 .block {
+	scroll-margin-top: calc(var(--header) - 2rem);
 	display: grid;
 	grid-template-columns: minmax(12rem, 1fr) minmax(0, 2.4fr);
 	gap: 2rem;
@@ -208,7 +219,7 @@ h1 { font-weight: 500; line-height: 1; }
 .section-title {
 	align-self: start;
 	position: sticky;
-	top: 2rem;
+	top: calc(var(--header) + 1.5rem);
 	font-size: clamp(1.8rem, 3vw, 2.75rem);
 	font-weight: 500;
 	line-height: 1.1;
@@ -260,10 +271,10 @@ footer a { text-decoration: none; }
 
 /* narrow screens: text first, portrait below it */
 @media (max-width: 860px) {
-	:root { --rail: 0rem; }
+	:root { --rail: 0rem; --header: 6rem; }
 	.rail, .wires { display: none; }
 	.hero { height: auto; max-height: none; min-height: 0; }
-	.topbar { flex-direction: column-reverse; align-items: stretch; padding: 1rem 0; }
+	.topbar { flex-direction: column-reverse; align-items: stretch; justify-content: center; gap: 0.6rem; }
 	.topbar nav { justify-content: space-between; gap: 0.5rem; }
 	.actions { justify-content: space-between; }
 	.hero-text { margin: 1.5rem 0 0; }
