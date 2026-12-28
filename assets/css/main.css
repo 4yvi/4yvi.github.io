@@ -268,6 +268,100 @@ details > ul { padding-bottom: 1rem; }
 .apps h3 img { width: 4.5rem; height: 4.5rem; }
 .apps .meta { margin-bottom: 0.6rem; }
 .apps .more { display: inline-block; margin-top: 0.75rem; font-size: 0.85rem; font-weight: 500; }
+.apps .links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 1.5rem; margin-top: 1.1rem; }
+.apps .links .more { margin-top: 0; }
+
+/* The video button: a dark pill with colours flowing around its edge. */
+@property --turn { syntax: "<angle>"; inherits: true; initial-value: 0deg; }
+.apps .watch {
+	--flow: conic-gradient(from var(--turn), #ff2d78, #ff8a3d, #ffd84d, #38e0a4, #2fb8ff, #7a5cff, #d64bff, #ff2d78);
+	position: relative;
+	isolation: isolate;
+	border-radius: 99rem;
+	padding: 2.5px;
+	background: var(--flow);
+	text-decoration: none;
+	animation: turn 4s linear infinite;
+	transition: transform 0.2s;
+}
+.apps .watch::before {
+	content: "";
+	position: absolute;
+	z-index: -1;
+	inset: -3px;
+	border-radius: inherit;
+	background: var(--flow);
+	filter: blur(11px);
+	opacity: 0.75;
+	animation: breathe 3s ease-in-out infinite;
+}
+.apps .watch span {
+	display: flex;
+	align-items: center;
+	gap: 0.55rem;
+	padding: 0.65rem 1.25rem;
+	border-radius: inherit;
+	background: var(--ink);
+	color: #fff;
+	font-size: 0.9rem;
+	font-weight: 500;
+}
+.apps .watch svg { fill: currentColor; }
+.apps .watch:hover { transform: scale(1.04); }
+.apps .watch:hover::before { filter: blur(15px); opacity: 1; animation: none; }
+@keyframes turn { to { --turn: 360deg; } }
+@keyframes breathe { 50% { opacity: 0.45; } }
+
+/* The window with the video, over the dimmed page. */
+html:has(.player[open]) { overflow: hidden; }
+.player {
+	margin: auto;
+	padding: 0;
+	border: 0;
+	background: none;
+	overflow: visible;
+	max-width: none;
+	max-height: none;
+}
+.player::backdrop { background: rgba(8, 8, 12, 0.82); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.player[open], .player[open]::backdrop { animation: appear 0.25s ease-out; }
+.player video {
+	display: block;
+	height: min(88vh, calc((100vw - 2rem) * 16 / 9), 1280px);
+	height: min(88dvh, calc((100vw - 2rem) * 16 / 9), 1280px);
+	width: auto;
+	aspect-ratio: 9 / 16;
+	border-radius: 1.25rem;
+	background: #05060a;
+	box-shadow: 0 2rem 6rem rgba(0, 0, 0, 0.6);
+}
+.player-close {
+	position: absolute;
+	z-index: 1;
+	top: 0;
+	left: calc(100% + 1rem);
+	display: grid;
+	place-items: center;
+	width: 2.75rem;
+	height: 2.75rem;
+	border: 0;
+	border-radius: 50%;
+	background: rgba(255, 255, 255, 0.16);
+	color: #fff;
+	cursor: pointer;
+}
+.player-close:hover { background: rgba(255, 255, 255, 0.32); }
+.player-close:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.player-close svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+@keyframes appear { from { opacity: 0; } }
+/* No room beside the video: the button lies on its corner. */
+@media (max-width: 640px), (max-aspect-ratio: 3/4) {
+	.player-close { top: 0.75rem; left: auto; right: 0.75rem; background: rgba(0, 0, 0, 0.6); }
+}
+@media (prefers-reduced-motion: reduce) {
+	.apps .watch, .apps .watch::before, .player[open], .player[open]::backdrop { animation: none; }
+	.apps .watch { transition: none; }
+}
 
 footer {
 	display: flex;
